@@ -1,0 +1,42 @@
+<testsuites id="" name="" tests="8" failures="0" skipped="8" errors="0" time="0.06357200000000011">
+<testsuite name="readFromCSVFile.spec.ts" timestamp="2026-12-11T13:26:41.665Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="Data Driven Testing Using CSV file in playwright : Playwright by Testers Talk" classname="readFromCSVFile.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Data Driven Testing Using CSV file in playwright : JavaScript by Testers Talk" classname="readFromCSVFile.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="readFromCSVFile.spec.ts" timestamp="2026-12-11T13:26:41.665Z" hostname="firefox" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="Data Driven Testing Using CSV file in playwright : Playwright by Testers Talk" classname="readFromCSVFile.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Data Driven Testing Using CSV file in playwright : JavaScript by Testers Talk" classname="readFromCSVFile.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="readFromCSVFile.spec.ts" timestamp="2026-12-11T13:26:41.665Z" hostname="webkit" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="Data Driven Testing Using CSV file in playwright : Playwright by Testers Talk" classname="readFromCSVFile.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Data Driven Testing Using CSV file in playwright : JavaScript by Testers Talk" classname="readFromCSVFile.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="readFromCSVFile.spec.ts" timestamp="2026-12-11T13:26:41.665Z" hostname="Google Chrome" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="Data Driven Testing Using CSV file in playwright : Playwright by Testers Talk" classname="readFromCSVFile.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Data Driven Testing Using CSV file in playwright : JavaScript by Testers Talk" classname="readFromCSVFile.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>

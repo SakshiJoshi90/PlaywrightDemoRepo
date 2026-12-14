@@ -1,0 +1,8 @@
+Data set name : TestDataSet2
+Skill : SpecFow by Testers Talk
+Skill : Rest Assured by Testers Talk
+Skill : Postman by Testers Talk
+Skill : API Testing by Testers Talk
+Skill : JavaScript by Testers Talk
+Skill : Cypress by Testers Talk
+Skill : Playwright by Testers Talk
